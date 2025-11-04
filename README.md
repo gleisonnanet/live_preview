@@ -68,7 +68,7 @@ live-preview/
 1. Clone este repositório:
 
 ```bash
-   git clone https://github.com/<seu-usuario>/live-preview.git
+   git clone git@github.com:gleisonnanet/live_preview.git
    cd live-preview
 ````
 
